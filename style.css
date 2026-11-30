@@ -1,0 +1,268 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fbf9f3;
+  color: #172e2a;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+h1, h2, h3, p {
+  margin: 0 0 0.75rem;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 3rem;
+  letter-spacing: -0.035em;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.15rem;
+}
+
+a {
+  color: #196055;
+  text-underline-offset: 0.15em;
+}
+
+a:hover {
+  color: #172e2a;
+}
+
+a:focus {
+  outline: 3px solid #196055;
+  outline-offset: 3px;
+}
+
+.container {
+  width: 92%;
+  max-width: 68rem;
+  margin: 0 auto;
+}
+
+.skip-link {
+  position: absolute;
+  top: -5rem;
+  left: 1rem;
+  z-index: 1;
+  padding: 0.45rem 0.8rem;
+  background: #ffffff;
+}
+
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid #d4ded9;
+}
+
+.header-layout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  padding: 0.75rem 0;
+}
+
+.site-name {
+  margin: 0;
+  color: #196055;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 0.3rem;
+}
+
+nav a {
+  display: block;
+  padding: 0.45rem 0.65rem;
+  border-radius: 0.3rem;
+  text-decoration: none;
+}
+
+nav a:hover, nav a[aria-current="page"] {
+  background: #e8f2ee;
+}
+
+nav a[aria-current="page"] {
+  font-weight: bold;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 2.25rem;
+  padding: 3rem 0 2.5rem;
+}
+
+.hero-text, .hero-media {
+  flex: 1;
+  min-width: 0;
+}
+
+.course-label {
+  color: #196055;
+  font-weight: bold;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.65rem;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 0.35rem;
+  padding: 0.65rem 1rem;
+  border-radius: 0.3rem;
+  background: #196055;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #172e2a;
+  color: #ffffff;
+}
+
+.learning {
+  margin-bottom: 3rem;
+  padding: 1.4rem 1.6rem;
+  border-radius: 0.55rem;
+  background: #e8f2ee;
+}
+
+.goals, .members {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.goals {
+  gap: 1.5rem;
+}
+
+.goals li {
+  flex: 1;
+}
+
+.goals strong {
+  display: block;
+  color: #196055;
+}
+
+.guide {
+  max-width: 48rem;
+  padding: 2.75rem 0 3rem;
+}
+
+.guide-intro, .guide-section {
+  margin-bottom: 2rem;
+}
+
+.guide-section:last-child {
+  margin-bottom: 0;
+}
+
+.habit {
+  padding: 0.95rem 0 0.2rem;
+  border-top: 1px solid #d4ded9;
+}
+
+.scenario {
+  margin-bottom: 0.85rem;
+  padding: 1rem 1.15rem;
+  border-left: 4px solid #196055;
+  background: #e8f2ee;
+}
+
+.scenario p {
+  margin-bottom: 0;
+}
+
+.references {
+  padding-left: 1.35rem;
+}
+
+.references li {
+  margin-bottom: 0.45rem;
+}
+
+.site-footer {
+  padding: 1.6rem 0;
+  background: #183f37;
+  color: #ffffff;
+}
+
+.footer-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.15rem 2rem;
+}
+
+.footer-project {
+  flex: 1 1 15rem;
+}
+
+.footer-team {
+  flex: 2 1 21rem;
+}
+
+.project-name, .team-label {
+  font-weight: bold;
+}
+
+.members {
+  flex-wrap: wrap;
+  gap: 0.35rem 0.9rem;
+}
+
+.members li {
+  flex: 1 1 11rem;
+}
+
+/* Stack the Home page columns when there is less room. */
+@media (max-width: 720px) {
+  .hero, .goals {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero {
+    gap: 1.4rem;
+    padding: 2rem 0;
+  }
+
+  h1 {
+    font-size: 2.15rem;
+  }
+
+  .goals {
+    gap: 0.85rem;
+  }
+
+  .guide {
+    padding-top: 2rem;
+  }
+}
